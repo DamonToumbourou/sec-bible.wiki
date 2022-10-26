@@ -1,3 +1,3 @@
 Welcome to the sec-bible wiki!
 
-[[Windows Forensics| Windows Forensics]]
+[[Windows Forensics| Windows Processes]]
